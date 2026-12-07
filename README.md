@@ -10,7 +10,7 @@ To install this patch, use a BPS patching program of your choice. I recommend FL
 STANDARD SC4RR:
 - Apply the "SC4_Rondo_Resprite_v1_1.bps" patch to an unmodified and headerless USA version of Super Castlevania IV via FLIPS. This ReadMe does not cover how to acquire rom files.
 
-SC4RR with Super Castlevania IV Uncensored:
+SC4RR W/ SUPER CASTLEVANIA IV UNCENSORED:
 NOTE: This patch DOES NOT work on a standard Super Castlevania IV rom by itself.
 - Go to https://www.romhacking.net/hacks/2928/ and install the version of Super Castlevania IV Uncensored that you want to use. This must be applied to your rom first BEFORE using "SC4RR_Uncensored_v1_1.bps".
 - Now you can apply the "SC4RR_Uncensored_v1_1.bps" patch included in this download.
