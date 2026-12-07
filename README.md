@@ -12,6 +12,9 @@ Apply this patch to an unmodified and headerless USA version of Super Castlevani
 CHANGELOG
 ---------
 
+V1.1
+- Fixed issue with Harpy enemy having misaligned wing tiles when wings were down
+
 V1.0
 - Initial Release
 
